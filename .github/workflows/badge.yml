@@ -1,0 +1,12 @@
+name: badge
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+  id-token: write
+jobs:
+  badge:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: sanhacks3/oidc-action-f34b@main
